@@ -55,6 +55,9 @@ applied without changing anything. It exits with 1 if it isn't, so it also works
 - **Layout, fonts and anything else:** edit the CSS in `styles/veldwerk/`. These
   files load after upstream's CSS, so plain rules override it.
 - **Logos and icons:** replace the files in `images/veldwerk/`, keeping the file names.
+- **"Verified Microsoft Domain" badge:** the "Checked by <Veldwerk logo>" strip is
+  added purely in CSS (`styles/veldwerk/content.css`, `#ms365-valid-badge::after`).
+  Upstream's `scripts/content.js` is untouched.
 
 Palette, taken from veldwerk.nl:
 
