@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Check by CyberDrain",
+  "name": "PhishControl by Veldwerk",
   "version": "1.2.0",
   "description": "Protect against phishing attacks targeting Microsoft 365 login pages with enterprise-grade detection",
   "permissions": [
@@ -21,19 +21,19 @@
     {
       "matches": ["http://*/*", "https://*/*"],
       "js": ["scripts/browser-polyfill-inline.js", "scripts/content.js"],
-      "css": ["styles/content.css"],
+      "css": ["styles/content.css", "styles/veldwerk/content.css"],
       "run_at": "document_idle",
       "all_frames": true
     }
   ],
   "action": {
     "default_popup": "popup/popup.html",
-    "default_title": "Check",
+    "default_title": "PhishControl",
     "default_icon": {
-      "16": "images/icon16.png",
-      "32": "images/icon32.png",
-      "48": "images/icon48.png",
-      "128": "images/icon128.png"
+      "16": "images/veldwerk/icon16.png",
+      "32": "images/veldwerk/icon32.png",
+      "48": "images/veldwerk/icon48.png",
+      "128": "images/veldwerk/icon128.png"
     }
   },
   "options_ui": {
@@ -41,10 +41,10 @@
     "open_in_tab": true
   },
   "icons": {
-    "16": "images/icon16.png",
-    "32": "images/icon32.png",
-    "48": "images/icon48.png",
-    "128": "images/icon128.png"
+    "16": "images/veldwerk/icon16.png",
+    "32": "images/veldwerk/icon32.png",
+    "48": "images/veldwerk/icon48.png",
+    "128": "images/veldwerk/icon128.png"
   },
   "web_accessible_resources": [
     {

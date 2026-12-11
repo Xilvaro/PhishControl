@@ -1,0 +1,14 @@
+/*
+ * Veldwerk brand fonts.
+ * Open Sans (SIL OFL 1.1, see fonts/OFL.txt) is bundled so no remote font
+ * request is needed. Veldwerk's headline face "univia-pro" is a licensed
+ * Adobe Fonts typeface and is NOT bundled; it is only used if installed.
+ */
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/open-sans-latin.woff2") format("woff2");
+}

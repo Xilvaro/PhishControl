@@ -1,0 +1,87 @@
+/*
+ * Veldwerk overlay for options/options.html.
+ * Loaded after options.css by branding/apply-branding.mjs. The primary
+ * colour is injected at runtime from config/branding.json.
+ */
+@import url("fonts.css");
+
+:root {
+  --primary-dark: #003366;
+  --secondary-teal-dark: #003366;
+  --secondary-teal-medium: #1F4F7F;
+  --secondary-light-green: #EBF5FF;
+  --success-color: #48A546;
+  --error-color: #D84848;
+  --radius: 10px;
+  --radius-lg: 14px;
+}
+
+/* Light theme (default and forced): Veldwerk light-blue sidebar, navy text */
+:root,
+:root.light-theme {
+  --sidebar-bg: #EBF5FF;
+  --border-color: #DCE6F0;
+  --text-primary: #003366;
+}
+
+/* Dark theme (forced, or system preference): navy instead of grey */
+:root.dark-theme {
+  --background-color: #001F3D;
+  --surface-color: #0A2E52;
+  --content-bg: #001F3D;
+  --sidebar-bg: #00264D;
+  --input-bg: #0A2E52;
+  --border-color: #1F4870;
+  --border-hover: #2D5F8F;
+  --text-primary: #FFFFFF;
+  --text-secondary: #C7D6E6;
+  --text-muted: #8FA7BF;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light-theme) {
+    --background-color: #001F3D;
+    --surface-color: #0A2E52;
+    --content-bg: #001F3D;
+    --sidebar-bg: #00264D;
+    --input-bg: #0A2E52;
+    --border-color: #1F4870;
+    --border-hover: #2D5F8F;
+    --text-primary: #FFFFFF;
+    --text-secondary: #C7D6E6;
+    --text-muted: #8FA7BF;
+  }
+}
+
+body {
+  font-family: "univia-pro", "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+.sidebar-title h2 {
+  font-weight: 800;
+}
+
+/* Veldwerk wordmark under the sidebar menu */
+.sidebar::after {
+  content: "";
+  display: block;
+  height: 40px;
+  margin: 16px 24px 24px;
+  background: url("../../images/veldwerk/veldwerk-logo.svg") no-repeat left center / contain;
+}
+
+:root.dark-theme .sidebar::after {
+  background-image: url("../../images/veldwerk/veldwerk-logo-white.svg");
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light-theme) .sidebar::after {
+    background-image: url("../../images/veldwerk/veldwerk-logo-white.svg");
+  }
+}

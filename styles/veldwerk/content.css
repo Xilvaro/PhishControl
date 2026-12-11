@@ -1,0 +1,25 @@
+/*
+ * Veldwerk overlay for styles/content.css (injected into web pages).
+ * Added to the manifest's content_scripts css list after content.css by
+ * branding/apply-branding.mjs. No fonts here: pages keep system fonts.
+ */
+:root {
+  --check-primary-color: #48A546;
+  --check-primary-hover: #3D8F3B;
+}
+
+.check-notification.error {
+  border-left: 4px solid #D84848 !important;
+  background: #FDF2F2 !important;
+}
+
+.check-notification.info,
+.check-notification.success {
+  border-left: 4px solid #48A546 !important;
+  background: #EBF5FF !important;
+}
+
+.check-suspicious {
+  outline: 2px dashed #D84848 !important;
+  background-color: rgba(216, 72, 72, 0.08) !important;
+}

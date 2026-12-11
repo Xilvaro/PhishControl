@@ -1,38 +1,38 @@
 {
-  "companyName": "CyberDrain",
-  "productName": "Check",
-  "supportUrl": "",
+  "companyName": "Veldwerk",
+  "productName": "PhishControl",
+  "supportUrl": "https://www.veldwerk.nl/contact/",
   "privacyPolicyUrl": "",
-  "aboutUrl": "",
+  "aboutUrl": "https://www.veldwerk.nl/",
   "version": "1.1.0",
-  "description": "Protect against phishing attacks targeting Microsoft 365 login pages with enterprise-grade detection",
+  "description": "Protect against phishing attacks targeting Microsoft 365 login pages",
   "branding": {
-    "primaryColor": "#F77F00",
-    "primaryHover": "#E56F00",
-    "primaryLight": "rgba(247, 127, 0, 0.1)",
-    "primaryDark": "#D96800",
-    "secondaryColor": "#003049",
-    "secondaryHover": "#004B73",
-    "secondaryLight": "rgba(0, 48, 73, 0.1)",
-    "secondaryDark": "#002236",
-    "accentColor": "#005C63",
-    "successColor": "#005C63",
-    "warningColor": "#F77F00",
-    "errorColor": "#DC2626",
+    "primaryColor": "#48A546",
+    "primaryHover": "#3D8F3B",
+    "primaryLight": "rgba(72, 165, 70, 0.15)",
+    "primaryDark": "#357F33",
+    "secondaryColor": "#003366",
+    "secondaryHover": "#004488",
+    "secondaryLight": "rgba(0, 51, 102, 0.1)",
+    "secondaryDark": "#00264D",
+    "accentColor": "#48A546",
+    "successColor": "#48A546",
+    "warningColor": "#F59E0B",
+    "errorColor": "#D84848",
     "textPrimary": "#FFFFFF",
-    "textSecondary": "#9CA3AF",
-    "textMuted": "#6B7280",
-    "textInverse": "#003049",
-    "bgPrimary": "#003049",
-    "bgSecondary": "rgba(255, 255, 255, 0.05)",
-    "bgSurface": "rgba(255, 255, 255, 0.03)",
-    "border": "rgba(255, 255, 255, 0.1)",
-    "borderHover": "rgba(247, 127, 0, 0.3)"
+    "textSecondary": "#C7D6E6",
+    "textMuted": "#8FA7BF",
+    "textInverse": "#003366",
+    "bgPrimary": "#003366",
+    "bgSecondary": "rgba(255, 255, 255, 0.06)",
+    "bgSurface": "rgba(255, 255, 255, 0.04)",
+    "border": "rgba(255, 255, 255, 0.12)",
+    "borderHover": "rgba(72, 165, 70, 0.4)"
   },
   "assets": {
-    "logoUrl": "images/icon48.png",
-    "iconUrl": "images/icon32.png",
-    "faviconUrl": "images/icon16.png",
+    "logoUrl": "images/veldwerk/veldwerk-mark.png",
+    "iconUrl": "images/veldwerk/icon32.png",
+    "faviconUrl": "images/veldwerk/icon16.png",
     "bannerUrl": "images/banner.png",
     "screenshotUrls": [
       "images/screenshot1.png",
@@ -48,11 +48,11 @@
     "customIconsEnabled": true
   },
   "features": {
-    "welcomeMessage": "Welcome to Check, CyberDrain's Microsoft 365 Phishing Protection - Safeguard Your Organization",
-    "tagline": "Advanced phishing detection for Microsoft 365 login pages by CyberDrain",
-    "securityBadgeText": "Protected by CyberDrain",
-    "blockedPageTitle": "Phishing Attempt Blocked by CyberDrain",
-    "blockedPageMessage": "This page appears to be a phishing attempt targeting Microsoft 365 credentials. CyberDrain has blocked access to protect your organization."
+    "welcomeMessage": "Welcome to PhishControl by Veldwerk - Microsoft 365 phishing protection",
+    "tagline": "Phishing detection for Microsoft 365 login pages, provided by Veldwerk",
+    "securityBadgeText": "Protected by Veldwerk",
+    "blockedPageTitle": "Phishing attempt blocked by Veldwerk",
+    "blockedPageMessage": "This page appears to be a phishing attempt targeting Microsoft 365 credentials. Veldwerk has blocked access to protect your organization."
   },
   "customText": {
     "extensionDescription": "Check provides enterprise-grade detection and blocking of phishing attempts targeting Microsoft 365 login pages, with comprehensive policy management and audit capabilities.",
@@ -74,10 +74,10 @@
     ]
   },
   "socialMedia": {
-    "twitter": "https://twitter.com/cyberdrain",
-    "linkedin": "https://linkedin.com/company/cyberdrain",
-    "youtube": "https://youtube.com/c/cyberdrain",
-    "github": "https://github.com/cyberdrain"
+    "twitter": "",
+    "linkedin": "",
+    "youtube": "",
+    "github": ""
   },
   "whiteLabel": {
     "enabled": true,
@@ -152,5 +152,8 @@
     "author": "Check Technologies",
     "maintainer": "security-team@check.com",
     "schema_version": "1.0"
-  }
+  },
+  "primaryColor": "#48A546",
+  "secondaryColor": "#003366",
+  "logoUrl": "images/veldwerk/veldwerk-mark.png"
 }
