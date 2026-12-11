@@ -1,0 +1,106 @@
+{
+  "$comment": "Veldwerk brand overlay. Edit values here, then run: node branding/apply-branding.mjs",
+  "id": "veldwerk",
+
+  "manifest": {
+    "files": ["manifest.json", "manifest.firefox.json"],
+    "name": "PhishControl by Veldwerk",
+    "actionTitle": "PhishControl",
+    "icons": {
+      "16": "images/veldwerk/icon16.png",
+      "32": "images/veldwerk/icon32.png",
+      "48": "images/veldwerk/icon48.png",
+      "128": "images/veldwerk/icon128.png"
+    },
+    "contentCss": ["styles/veldwerk/content.css"]
+  },
+
+  "stylesheets": [
+    { "file": "popup/popup.html", "href": "../styles/veldwerk/popup.css" },
+    { "file": "options/options.html", "href": "../styles/veldwerk/options.css" },
+    { "file": "blocked.html", "href": "styles/veldwerk/blocked.css" }
+  ],
+
+  "brandingConfig": {
+    "file": "config/branding.json",
+    "merge": {
+      "companyName": "Veldwerk",
+      "productName": "PhishControl",
+      "supportUrl": "https://www.veldwerk.nl/contact/",
+      "aboutUrl": "https://www.veldwerk.nl/",
+      "primaryColor": "#48A546",
+      "secondaryColor": "#003366",
+      "logoUrl": "images/veldwerk/veldwerk-mark.png",
+      "description": "Protect against phishing attacks targeting Microsoft 365 login pages",
+      "branding": {
+        "primaryColor": "#48A546",
+        "primaryHover": "#3D8F3B",
+        "primaryLight": "rgba(72, 165, 70, 0.15)",
+        "primaryDark": "#357F33",
+        "secondaryColor": "#003366",
+        "secondaryHover": "#004488",
+        "secondaryLight": "rgba(0, 51, 102, 0.1)",
+        "secondaryDark": "#00264D",
+        "accentColor": "#48A546",
+        "successColor": "#48A546",
+        "warningColor": "#F59E0B",
+        "errorColor": "#D84848",
+        "textPrimary": "#FFFFFF",
+        "textSecondary": "#C7D6E6",
+        "textMuted": "#8FA7BF",
+        "textInverse": "#003366",
+        "bgPrimary": "#003366",
+        "bgSecondary": "rgba(255, 255, 255, 0.06)",
+        "bgSurface": "rgba(255, 255, 255, 0.04)",
+        "border": "rgba(255, 255, 255, 0.12)",
+        "borderHover": "rgba(72, 165, 70, 0.4)"
+      },
+      "assets": {
+        "logoUrl": "images/veldwerk/veldwerk-mark.png",
+        "iconUrl": "images/veldwerk/icon32.png",
+        "faviconUrl": "images/veldwerk/icon16.png"
+      },
+      "features": {
+        "welcomeMessage": "Welcome to PhishControl by Veldwerk - Microsoft 365 phishing protection",
+        "tagline": "Phishing detection for Microsoft 365 login pages, provided by Veldwerk",
+        "securityBadgeText": "Protected by Veldwerk",
+        "blockedPageTitle": "Phishing attempt blocked by Veldwerk",
+        "blockedPageMessage": "This page appears to be a phishing attempt targeting Microsoft 365 credentials. Veldwerk has blocked access to protect your organization."
+      },
+      "socialMedia": {
+        "twitter": "",
+        "linkedin": "",
+        "youtube": "",
+        "github": ""
+      }
+    }
+  },
+
+  "textReplacements": [
+    {
+      "file": "popup/popup.html",
+      "find": "src=\"../images/icon32.png\"",
+      "replace": "src=\"../images/veldwerk/icon32.png\""
+    },
+    {
+      "file": "popup/popup.html",
+      "find": "id=\"companyName\">CyberDrain<",
+      "replace": "id=\"companyName\">Veldwerk<"
+    },
+    {
+      "file": "options/options.html",
+      "find": "<img src=\"../images/icon48.png\" alt=\"Check Logo\" class=\"sidebar-logo\" id=\"sidebarLogo\">",
+      "replace": "<img src=\"../images/veldwerk/icon48.png\" alt=\"PhishControl Logo\" class=\"sidebar-logo\" id=\"sidebarLogo\">"
+    },
+    {
+      "file": "options/options.html",
+      "find": "<img src=\"../images/icon48.png\" alt=\"Check Logo\" class=\"mobile-logo\" id=\"mobileLogo\">",
+      "replace": "<img src=\"../images/veldwerk/icon48.png\" alt=\"PhishControl Logo\" class=\"mobile-logo\" id=\"mobileLogo\">"
+    },
+    {
+      "file": "blocked.html",
+      "find": "Protected by <strong id=\"companyName\">Check</strong>",
+      "replace": "Protected by <strong id=\"companyName\">Veldwerk</strong>"
+    }
+  ]
+}

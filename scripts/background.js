@@ -66,7 +66,7 @@ class RogueAppsManager {
     this.defaultConfig = {
       enabled: true,
       source_url:
-        "https://raw.githubusercontent.com/huntresslabs/rogueapps/refs/heads/main/public/rogueapps.json",
+        "https://huntresslabs.github.io/rogueapps/rogueapps.json",
       cache_duration: 86400000, // 24 hours
       update_interval: 43200000, // 12 hours
       detection_action: "warn",
@@ -1758,6 +1758,8 @@ class CheckBackground {
       await this.refreshPolicy();
       // Reload DetectionRulesManager configuration to pick up policy changes
       await safe(this.detectionRulesManager.reloadConfiguration());
+      // Pick up allowlist/protected-domain changes without a service worker restart
+      await this._handleDetectionRulesUpdated(this.detectionRulesManager.cachedRules);
     }
   }
 

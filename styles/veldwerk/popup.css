@@ -1,0 +1,56 @@
+/*
+ * Veldwerk overlay for popup/popup.html.
+ * Loaded after popup.css by branding/apply-branding.mjs. Colours themselves
+ * come from config/branding.json (see branding/brand.json); this file only
+ * adjusts what branding.json cannot express.
+ */
+@import url("fonts.css");
+
+body {
+  font-family: "univia-pro", "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Header: solid Veldwerk navy with a green rule, like veldwerk.nl's hero */
+.popup-header {
+  background: #003366;
+  border-bottom: 3px solid var(--theme-primary);
+}
+
+.popup-header::before {
+  background: linear-gradient(135deg, rgba(72, 165, 70, 0.35) 0%, rgba(0, 51, 102, 0) 60%);
+  opacity: 1;
+}
+
+.logo {
+  border-radius: 8px;
+}
+
+.extension-title {
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.header-settings-btn {
+  border-radius: 10px;
+}
+
+.header-settings-btn:hover {
+  background: rgba(72, 165, 70, 0.25);
+}
+
+/* Veldwerk's rounded 10px buttons */
+button,
+.action-btn,
+.btn {
+  border-radius: 10px;
+}
+
+/* Footer: show the Veldwerk wordmark instead of the plain company name */
+.company-name {
+  display: inline-block;
+  width: 84px;
+  height: 24px;
+  font-size: 0;
+  color: transparent;
+  background: url("../../images/veldwerk/veldwerk-logo-white.svg") no-repeat right center / contain;
+}
